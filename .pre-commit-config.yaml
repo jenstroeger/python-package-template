@@ -15,7 +15,7 @@ repos:
 
 # Commitizen enforces semantic and conventional commit messages.
 - repo: https://github.com/commitizen-tools/commitizen
-  rev: f6be1834c1d5c46f3ad126fb112ca599b6ade685  # frozen: v4.19.2
+  rev: 8e12cbd6699989c4697de4b10e1fea59b783e97e  # frozen: v4.20.5
   hooks:
   - id: commitizen
     name: Check conventional commit message
@@ -23,7 +23,7 @@ repos:
 
 # Ruff formats and lints code.
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: 38bfb07c0c64c304f47eb52090f8288150c77730  # frozen: v0.17.1
+  rev: 580f4ecf88124e8226fb96231fe92f115d14b339  # frozen: v0.17.8
   hooks:
   - id: ruff-format
     args: [--config, pyproject.toml]
@@ -98,7 +98,7 @@ repos:
 
 # Check and prettify the configuration files.
 - repo: https://github.com/macisamuele/language-formatters-pre-commit-hooks
-  rev: 4380fbb73a154b5f5624794c1c78d9719ccc860f  # frozen: v2.16.0
+  rev: 1148088ed042353f712bbad97d844d3ccf5b73d9  # frozen: v2.17.0
   hooks:
   - id: pretty-format-yaml
     args: [--autofix]
